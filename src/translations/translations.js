@@ -34,7 +34,7 @@ export const translations = {
       toolsTitle: 'Työkalut',
       educationTitle: 'Koulutus',
       extraBoxText: `<strong>Oulun yliopisto, tietotekniikka Diplomiopinnot 2025 - </strong><br><br>
-        Opintopisteitä 50/120 (keväällä 85-90)<br>Olen erikoistunut soveltavaan tietotekniikkaan. 
+        Opintopisteitä 57/120 (keväällä 85-90)<br>Olen erikoistunut soveltavaan tietotekniikkaan. 
         Opinnot ovat olleet kiinnostavia ja olen suoriutunut hyvin kursseista. 
         Tavoitteeni on valmistua diplomi-insinööriksi ensi syksyn aikana. 
         Tätä varten haluan löytää itselleni hyvän diplomityöpaikan kesän aikana.<br><br>
@@ -164,6 +164,7 @@ export const translations = {
         BachelorThesis: 'Kandidaatintyö',
         portfolio: 'Portfolio-sivusto',
         mobileComputingApp: 'Mobiilisovellusohjelmointi',
+        financeTrackingApp: 'Taloudenhallintasovellus, Android (työn alla)',
         tamagotchi: 'Tamagotchi-projekti',
         XRGame: 'XR-peli',
         financeTrackerWeb: 'Taloudenhallintasovellus',
@@ -180,6 +181,7 @@ export const translations = {
         BachelorThesis: 'VR pelin, joka valmentaa lapsia magneettikuvaukseen, jatkokehitystä Unitylla.',
         portfolio: 'Henkilökohtainen portfolio-sivusto, joka esittelee projekteja ja taitoja. Rakennettu Reactilla.',
         mobileComputingApp: 'Android-sovellus mobiililaitteiden laskenta- ja anturiominaisuuksien hyödyntämiseen.',
+        financeTrackingApp: 'Android-sovellus taloudenhallintaan.',
         tamagotchi: 'C-kielellä toteutettu Tamagotchi-peli mikrokontrollerille.',
         XRGame: 'XR-peli Unitylla, joka hyödyntää virtuaalitodellisuutta.',
         financeTrackerWeb: 'Web-pohjainen budjetointisovellus menojen ja tulojen seuraamiseen.',
@@ -224,6 +226,11 @@ export const translations = {
           Tämä projekti toimii konkreettisena esimerkkinä Android-sovelluskehityksen perusteista ja Kotlin-pohjaisen mobiilisovelluksen toteutuksesta. 
           Se osoittaa ymmärrystä mobiilialustan erityispiirteistä, projektirakenteesta sekä Android-ekosysteemin työkalujen ja kirjastojen käytöstä.`,
         
+        financeTrackingApp: `Kehitän Android-sovelluksen Kotlinilla ja Jetpack Composella talouden kuukausittaiseen seurantaan. Sovellus hyödyntää modernia MVVM-arkkitehtuuria, Room-tietokantaa, 
+          Flow-pohjaista reaktiivista tilanhallintaa sekä Hilt-riippuvuuksien injektiota. Käyttäjä voi lisätä tuloja ja menoja eri kuukausille, tarkastella kategorioita sekä nähdä kuukausikohtaiset yhteenvedot ja prosentuaaliset 
+          muutokset edelliseen kuukauteen verrattuna. Projekti keskittyy selkeään arkkitehtuuriin, hyvään käyttökokemukseen ja tuotantotasoiseen koodirakenteeseen. Sovellus toimii portfolioprojektina, joka demonstroi Android-kehityksen 
+          best practice -ratkaisuja erityisesti finanssialan käyttötapauksissa.`,
+
         tamagotchi: `Tämä projekti on virtuaalinen Tamagotchi-lemmikkipeli, joka on toteutettu kokonaisuudessaan C-ohjelmointikielellä osana kurssia Computer Systems. 
           Pelissä pelaaja huolehtii lemmikistä interaktiivisesti, ja sovelluksen logiikka on rakennettu alusta alkaen C:n perusrakenteiden päälle, mikä tarjoaa syvällisen harjoituksen matalan tason tilan hallinnasta ja ohjelmointikielen ominaisuuksista. <br><br>
           Projekti näyttää, miten peli- ja tilahallintaa voidaan toteuttaa ilman valmiita pelimoottoreita tai korkeampia kirjastoja, keskittyen sen sijaan C:n perusteisiin, kuten muuttujien hallintaan, silmukoihin, ehtoihin ja konsolipohjaiseen syöte- ja tulostuslogiikkaan.
@@ -343,7 +350,7 @@ export const translations = {
       toolsTitle: 'Tools',
       educationTitle: 'Education',
       extraBoxText: `<strong>University of Oulu, Computer Science - Master's Studies 2025 -</strong><br><br>
-        50/120 ECTS completed (85-90 ECTS by spring)<br>
+        57/120 ECTS completed (85-90 ECTS by spring)<br>
         I specialize in applied computer science.
         The studies have been interesting, and I have performed well in my courses.
         My goal is to graduate as a Master of Science in Technology next autumn.
@@ -514,6 +521,7 @@ export const translations = {
         BachelorThesis: 'Bachelor Thesis',
         portfolio: 'Portfolio Website',
         mobileComputingApp: 'Mobile Computing App',
+        financeTrackingApp: 'Finance Tracking App, Android (in progress)',
         tamagotchi: 'Tamagotchi Project',
         XRGame: 'XR Game',
         financeTrackerWeb: 'Finance Tracker',
@@ -530,6 +538,7 @@ export const translations = {
         BachelorThesis: 'Continuation development of a VR game training children for MRI using Unity.',
         portfolio: 'Personal portfolio website showcasing projects and skills. Built with React.',
         mobileComputingApp: 'Android application utilizing mobile device computing and sensor capabilities.',
+        financeTrackingApp: 'Mobile application for tracking personal finances and budgeting.',
         tamagotchi: 'Tamagotchi game implemented in C for microcontroller.',
         XRGame: 'XR game built with Unity, utilizing virtual reality.',
         financeTrackerWeb: 'Web-based budgeting application for tracking expenses and income.',
@@ -573,6 +582,11 @@ export const translations = {
           The project's folder structure follows Android development best practices, and the source code is clearly organized within the app directory, making the project easy to understand even for an external developer. <br><br>
           This project serves as a concrete example of the fundamentals of Android application development and Kotlin-based mobile application implementation. 
           It demonstrates an understanding of mobile platform characteristics, project structure, and the use of tools and libraries within the Android ecosystem.`,
+
+        financeTrackingApp: `I am developing an Android application using Kotlin and Jetpack Compose for monthly financial tracking. The application utilizes a modern 
+          MVVM architecture, a Room database, Flow-based reactive state management, and Hilt dependency injection. Users can add income and expenses for different months, 
+          view categories, and see monthly summaries as well as percentage changes compared to the previous month. The project focuses on clear architecture, good user experience, 
+          and production-level code structure. The application serves as a portfolio project that demonstrates Android development best practices, particularly for financial domain use cases.`,
 
         tamagotchi: `This project is a virtual Tamagotchi-style pet game implemented entirely in the C programming language as part of the Computer Systems course. 
           In the game, the player interactively takes care of a pet, and the application logic is built from the ground up using C's fundamental constructs, providing in-depth practice in low-level state management and core language features. <br><br>

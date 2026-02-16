@@ -32,6 +32,16 @@ export const getProjects = (t) => [
     type: t.projects.school,
   },
   {
+    id: "finance-tracking-app",
+    name: t.projects.names.financeTrackingApp,
+    description: t.projects.descriptions.financeTrackingApp,
+    descriptionLong: t.projects.descriptionsLong?.financeTrackingApp,
+    link: "https://github.com/jtuikka/android-finance-app",
+    media: "",
+    technologies: ["kotlin", "androidstudio", "github"],
+    type: t.projects.personal,
+  },
+  {
     id: "tamagotchi",
     name: t.projects.names.tamagotchi,
     description: t.projects.descriptions.tamagotchi,
