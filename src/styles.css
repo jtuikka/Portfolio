@@ -63,7 +63,6 @@ body {
 .topbar{
   position: fixed;
   inset: 0 0 auto 0;   /* top:0; left:0; right:0 */
-  width: 100vw;        /* tärkeä: ei perustu parentin leveyteen */
   height: var(--topbar-h);
   z-index: 9999;
 
@@ -337,12 +336,6 @@ body {
   opacity: .8;
 }
 
-.languageList {
-  margin-top: -24px;
-  padding-left: 1.2rem;
-  margin-bottom: 16px;
-}
-
 /* =========================================================
    Legacy / Optional: Hero Layout (kept for later use)
    ========================================================= */
@@ -445,15 +438,12 @@ body {
    ========================================================= */
 .skillsSection{
   margin-top: 48px;
-  padding-left: 2.5%;
-  padding-right: 2.5%;
 }
 
 .skillsTitle{
   font-size: 24px;
   font-weight: 600;
-  margin: 0 0 12px;
-  margin-left: 2.5%;
+  margin: 0 0 12px 5%;
 }
 
 /* Tools */
@@ -465,7 +455,6 @@ body {
 
 .toolsList{
   list-style: none;
-  margin: 16px 0 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
@@ -507,6 +496,7 @@ body {
   margin-top: 64px;
   padding-left: 2.5%;
   padding-right: 2.5%;
+  padding-bottom: 16px;
 
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -518,10 +508,40 @@ body {
   min-width: 0;
 }
 
+.aiToolsSection{
+  margin-top: 32px;
+}
+
+.aiToolsSection .toolIcon{
+  padding: 3px;
+  border-radius: 5px;
+  background: var(--text);
+}
+
 .extrasRight{
   display: flex;
   flex-direction: column;
   gap: 18px;
+}
+
+.workExperienceSection a{
+  color: inherit;
+}
+
+.workExperienceList{
+  list-style: none;
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.workExperienceList h3{
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.workExperienceList p + p{
+  margin-top: 6px;
 }
 
 .infoBox{
@@ -530,6 +550,12 @@ body {
   color: var(--text);
   background: var(--panel-bg);
   border-radius: 14px;
+}
+
+.languageList{
+  display: grid;
+  gap: 6px;
+  padding-left: 1.2rem;
 }
 
 /* =========================================================
@@ -726,13 +752,44 @@ body {
 }
 
 /* =========================================================
-   Projects grid (Languages page)
+   Project cards and featured projects
    ========================================================= */
 
 .projectsGrid{
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
+}
+
+#projects{
+  scroll-margin-top: calc(var(--topbar-h) + 16px);
+}
+
+.featuredProjects{
+  margin-top: 40px;
+  padding-inline: 2.5%;
+}
+
+.featuredProjectsHeader{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 16px;
+}
+
+.featuredProjectsHeader .projectsTitle{
+  margin: 0;
+}
+
+.featuredProjectsLink{
+  color: var(--text);
+  text-underline-offset: 3px;
+}
+
+.featuredProjects .projectsGrid{
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .projectCard{
@@ -770,6 +827,7 @@ body {
   font-size: 13px;
   font-weight: 600;
   opacity: .95;
+  overflow-wrap: anywhere;
 }
 
 .projectDescription{
@@ -811,7 +869,7 @@ body {
   padding: 4px 8px;
   border-radius: 999px;
   font-weight: 500;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
   opacity: 0.85;
 }
 
@@ -832,10 +890,13 @@ body {
 }
 
 @media (max-width: 800px){
-  .projectsGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .projectsGrid,
+  .featuredProjects .projectsGrid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px){
+  .featuredProjects .projectsGrid{ grid-template-columns: 1fr; }
+
   /* Kortin sisäinen asettelu mobiilissa */
   .projectHeader{
     display: flex;

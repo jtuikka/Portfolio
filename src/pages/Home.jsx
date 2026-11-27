@@ -1,14 +1,39 @@
+import { Link } from "react-router-dom";
 import LanguagesCarousel from "../components/LanguagesCarousel";
+import ProjectsGrid from "../components/ProjectsGrid";
 import { getLanguages } from "../data/languages";
-import { getTools } from "../data/tools";
+import { getProjects } from "../data/projects";
+import { getAiTools, getTools } from "../data/tools";
 import { useLanguage } from "../context/LanguageContext";
 import { translations } from "../translations/translations";
+
+const linkedInProfileUrl = "https://www.linkedin.com/in/janne-tuikka/";
+const featuredProjectIds = ["finance-tracking-app", "height-scale", "bachelor-thesis"];
+
+function ToolList({ tools }) {
+  return (
+    <ul className="toolsList">
+      {tools.map(({ id, name, icon, description }) => (
+        <li className="toolItem" key={id}>
+          <div className="toolMeta">
+            <img src={icon} alt="" className="toolIcon" loading="lazy" />
+            <span className="toolName">{name}</span>
+          </div>
+          <p className="toolDescription">{description}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default function Home() {
   const { language } = useLanguage();
   const t = translations[language];
   const languages = getLanguages(t);
-  const tools = getTools(t);
+  const projects = getProjects(t);
+  const featuredProjects = featuredProjectIds
+    .map((id) => projects.find((project) => project.id === id))
+    .filter(Boolean);
 
   return (
     <>
@@ -80,7 +105,7 @@ export default function Home() {
 
             <a
               className="contactBtn"
-              href="https://www.linkedin.com/in/janne-tuikka/"
+              href={linkedInProfileUrl}
               target="_blank"
               rel="noreferrer"
             >
@@ -105,42 +130,66 @@ export default function Home() {
           </div>
         </aside>
       </main>
-      
+
       <section className="skillsSection">
         <h2 className="skillsTitle">{t.home.programmingLanguagesTitle}</h2>
         <LanguagesCarousel items={languages} key={language} />
       </section>
-      
+
+      <section className="featuredProjects" aria-labelledby="featured-projects-title">
+        <div className="featuredProjectsHeader">
+          <h2 className="projectsTitle" id="featured-projects-title">{t.home.featuredProjectsTitle}</h2>
+          <Link className="featuredProjectsLink" to="/languages#projects">
+            {t.home.allProjects}
+          </Link>
+        </div>
+        <ProjectsGrid projects={featuredProjects} languages={languages} t={t} linkState={{ from: "/" }} />
+      </section>
+
       <section className="extrasSection">
         <div className="toolsSection">
           <h2 className="toolsTitle">{t.home.toolsTitle}</h2>
-          <ul className="toolsList">
-            {tools.map((tool) => (
-              <li className="toolItem" key={tool.name}>
-                <div className="toolMeta">
-                  <img
-                    src={tool.icon}
-                    alt={`${tool.name} ${t.common.logo}`}
-                    className="toolIcon"
-                    loading="lazy"
-                  />
-                  <span className="toolName">{tool.name}</span>
-                </div>
-                <p className="toolDescription">{tool.description}</p>
-              </li>
-            ))}
-          </ul>
+          <ToolList tools={getTools(t)} />
+          <section className="aiToolsSection" aria-labelledby="ai-tools-title">
+            <h3 className="toolsTitle" id="ai-tools-title">{t.home.aiToolsTitle}</h3>
+            <ToolList tools={getAiTools(t)} />
+          </section>
         </div>
 
         <aside className="extrasRight">
-          <h2 className="toolsTitle">{t.home.educationTitle}</h2>
-          <div className="infoBox" dangerouslySetInnerHTML={{ __html: t.home.extraBoxText }}></div>
-          <h2 className="toolsTitle">{t.home.languagesTitle}</h2>
-          <ul className="languageList">
-            {t.home.extraBox2.map((lang, i) => (
-              <li key={i}>{lang}</li>
-            ))}
-          </ul>
+          <section className="workExperienceSection" aria-labelledby="work-experience-title">
+            <h2 className="toolsTitle" id="work-experience-title">
+              {t.home.workExperienceTitle}
+            </h2>
+            <div className="infoBox">
+              <ul className="workExperienceList">
+                {t.home.workExperience.map(({ company, role, details, description }) => (
+                  <li key={company}>
+                    <h3>{role}</h3>
+                    <p>{company} · {details}</p>
+                    <p>{description}</p>
+                  </li>
+                ))}
+              </ul>
+              <a href={linkedInProfileUrl} target="_blank" rel="noreferrer">
+                {t.home.workExperienceLink}
+              </a>
+            </div>
+          </section>
+          <section>
+            <h2 className="toolsTitle">{t.home.educationTitle}</h2>
+            <div className="infoBox" dangerouslySetInnerHTML={{ __html: t.home.extraBoxText }}></div>
+          </section>
+          <section aria-labelledby="spoken-languages-title">
+            <h2 className="toolsTitle" id="spoken-languages-title">{t.home.languagesTitle}</h2>
+            <div className="infoBox">
+              <ul className="languageList">
+                {t.home.extraBox2.map((lang) => (
+                  <li key={lang}>{lang}</li>
+                ))}
+              </ul>
+            </div>
+          </section>
         </aside>
       </section>
     </>

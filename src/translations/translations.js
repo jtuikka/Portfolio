@@ -13,16 +13,16 @@ export const translations = {
     },
     home: {
       welcomeTitle: 'Tervetuloa portfoliooni!',
-      welcomeText: `Hei! Olen Janne, neljännen vuoden <strong>tietotekniikan</strong> opiskelija, joka on kiinnostunut ohjelmistojen suunnittelusta ja kehityksestä. 
-      Etsin tällä hetkellä itselleni <strong>harjoittelupaikkaa</strong> sekä <strong>diplomityöpaikkaa</strong>. Olen kiinnostunut erityisesti
-      <strong>full stack -kehityksestä</strong>, <strong>mobiilisovelluksista</strong> sekä <strong>pelikehityksestä</strong>, mutta olen avoin
-       kaikenlaiselle alan töille. Olen valmis oppimaan uusia taitoja töitä varten enkä pelkää haasteita. Asun tällä hetkellä <strong>Oulussa</strong>, mutta
-       olen valmis muuttamaan muualle <strong>Suomeen</strong> tai <strong>ulkomaille</strong>.<br><br>
-       Olen avoin myös tekemään <strong>projekteja</strong> yrityksille ja yksityishenkilöille. Jotta tämä onnistuu vaivattomasti, 
-       minulta löytyy <strong>Y-tunnus</strong>. Projekteina voin suunnitella ja/tai toteuttaa esimerkiksi <strong>web-sovelluksia</strong> ja
-        <strong>mobiilisovelluksia</strong>. Ota yhteyttä, niin keskustellaan lisää!<br><br>
-       Tässä portfoliossa esittelen taitoja ja projekteja, joita olen tehnyt opintojeni aikana sekä omalla ajallani.
-       Tutustu rauhassa ja ota yhteyttä, jos jokin herätti mielenkiintosi!`,
+      welcomeText: `Hei! Olen Janne, viidennen vuoden tietotekniikan opiskelija Oulun yliopistossa. Kehitän Nordealla Android-sovelluksia Kotlinilla,
+        ja <strong>Android-kehitys</strong> on tällä hetkellä vahvin osaamisalueeni. Minua kiinnostavat myös full stack -kehitys, muut mobiilialustat ja pelikehitys.<br><br>
+        Tutkinnostani puuttuu enää diplomityö. Etsin <strong>diplomityöpaikkaa</strong>, jossa pääsen ratkaisemaan konkreettisen ongelman ohjelmiston avulla.
+        Aihe voisi olla esimerkiksi uuden ominaisuuden rakentaminen tai olemassa olevan sovelluksen jatkokehitys. Haluaisin suunnitella ja toteuttaa ratkaisun sekä arvioida, miten hyvin se toimii käytännössä.
+        Jos aiheeseen sopii tekoäly, tutkisin mielelläni, voiko siitä olla hyötyä esimerkiksi toteutusvaihtoehtojen vertailussa tai testien laatimisessa.<br><br>
+        <strong>Ohjelmistokonsultoinnissa</strong> minua kiinnostavat projektit, joissa voin liittyä asiakkaan tiimiin sovituksi ajaksi ja osallistua itse toteutukseen.
+        Lähtisin mielelläni mukaan esimerkiksi silloin, kun tiimi tarvitsee lisätekijää uuden ominaisuuden rakentamiseen tai sovelluksen kehittämiseen.
+        Otan myös vastaan web- ja mobiilisovellusprojekteja omalla Y-tunnuksellani.<br><br>
+        Asun Oulussa ja olen valmis muuttamaan muualle Suomeen tai ulkomaille. Tältä sivulta löydät työnäytteitä opinnoistani ja omista projekteistani.
+        Jos teillä on mielessä diplomityöaihe tai tarvitsette kehittäjää projektiin, jutellaan.`,
       degree: 'Tietotekniikan kandi',
       phone: 'Puhelin',
       email: 'Sähköposti',
@@ -30,14 +30,25 @@ export const translations = {
       linkedin: 'LinkedIn',
       phoneNumber: '+358 44 317 6026',
       emailAddress: 'janne.e.tuikka@gmail.com',
+      workExperienceTitle: 'Työkokemus',
+      workExperienceLink: 'Katso LinkedIn-profiilini',
+      workExperience: [
+        {
+          company: 'Nordea',
+          role: 'Associate IT Developer (Android)',
+          details: 'Harjoittelu · huhtikuu 2026 – nykyhetki · Oulu',
+          description: 'Android-sovelluskehitystä Kotlinilla ja Android Studiolla.'
+        }
+      ],
       programmingLanguagesTitle: 'Ohjelmointikielet',
+      featuredProjectsTitle: 'Valitut projektit',
+      allProjects: 'Katso kaikki projektit',
       toolsTitle: 'Työkalut',
+      aiToolsTitle: 'Tekoälytyökalut',
       educationTitle: 'Koulutus',
       extraBoxText: `<strong>Oulun yliopisto, tietotekniikka Diplomiopinnot 2025 - </strong><br><br>
-        Opintopisteitä 57/120 (keväällä 85-90)<br>Olen erikoistunut soveltavaan tietotekniikkaan. 
-        Opinnot ovat olleet kiinnostavia ja olen suoriutunut hyvin kursseista. 
-        Tavoitteeni on valmistua diplomi-insinööriksi ensi syksyn aikana. 
-        Tätä varten haluan löytää itselleni hyvän diplomityöpaikan kesän aikana.<br><br>
+        Suoritettuna 90/120 opintopistettä keskiarvolla 3,6. Olen erikoistunut soveltavaan tietotekniikkaan.<br>
+        Tutkinnostani puuttuu enää diplomityö, ja etsin parhaillaan diplomityöpaikkaa.<br><br>
         <strong>Oulun yliopisto, tietotekniikka Kandidaatti 2022 - 2025</strong><br><br>
         180 opintopistettä 4,2 keskiarvolla.<br>
         Valmistuin kandidaatiksi keväällä 2025, pääaineena tietotekniikka ja sivuaineena yrittäjyys. <br><br>
@@ -47,13 +58,18 @@ export const translations = {
       languagesTitle: 'Kielet',
       extraBox2: ['Suomi (äidinkieli)', 'Englanti (erinomainen)', 'Ruotsi (perusteet)'],
       toolDescriptions: {
+        chatgpt: 'Käytän ChatGPT:tä apuna omien ohjelmistoprojektieni suunnittelussa ja koodaamisessa.',
+        gemini: 'Käytän Geminiä apuna, kun kirjoitan koodia Android-sovelluksiin.',
+        antigravity: 'Käytän Antigravitya töissä Android-, iOS- ja web-sovellusten kehittämiseen.',
+        jira: 'Käytän Jiraa työtehtävien ja virheraporttien seurantaan ohjelmistokehityksessä.',
+        jenkins: 'Jenkinsillä voi automatisoida ohjelmiston koonnin ja testauksen CI/CD-putkissa.',
         git: 'Käytän versionhallintaan Git-työkalua yhdessä GitHubin kanssa. Osaan käyttää Gitin peruskäskyjä tehokkaasti.',
         github: 'GitHub on alusta, jota käytän projektien jakamiseen ja hallitsemiseen. Tunnen GitHubin ominaisuudet hyvin.',
         figma: 'Suunnittelen käyttöliittymiä ja prototyyppejä Figma-työkalulla. Osaan luoda interaktiivisia malleja.',
         vscode: 'Koodieditori, jota käytän päivittäiseen ohjelmointiin ja debuggaamiseen. Käytän erilaisia laajennuksia työn tehostamiseksi.',
         androidstudio: 'Osaan hyödyntää Android Studioa mobiilisovellusten kehityksessä. Android Studiolla testaan sovelluksia eri laitteilla.',
         unity: 'Käytän Unitya pelien kehitykseen. Tunnen Unityn perusominaisuudet ja työkalut pelimekaniikkojen toteuttamiseen.',
-        arduino: 'Olen käyttänyt Arduino-alustaa mikrokontrolleripohjaisten projektien toteuttamiseen. Tunnen Arduinon ohjelmoinnin perusteet.',
+        arduino: 'Olen käyttänyt Arduino IDE:tä mikrokontrollerien ohjelmointiin projekteissa.',
         expo: 'Olen käyttänyt Expoa React Native -sovellusten kehityksessä. Expo helpottaa sovellusten rakentamista ja testaamista.',
         raspberrypi: 'Olen käyttänyt Raspberry Pi -laitteita projekteissa, kuten IoT-sääaseman rakentamisessa. Tunnen laitteen peruskäytön ja ohjelmoinnin.'
       }
@@ -327,18 +343,16 @@ export const translations = {
     },
     home: {
       welcomeTitle: 'Welcome to my portfolio!',
-      welcomeText: `Hi! I'm Janne, a fourth-year <strong>Computer Science and Engineering</strong> student with a strong interest in software design and development.
-        I am currently looking for an <strong>internship</strong> as well as a <strong>Master's thesis position</strong>. I am particularly interested in
-        <strong>full stack development</strong>, <strong>mobile applications</strong>, and <strong>game development</strong>, but I am open
-        to all kinds of opportunities within the field. I am eager to learn new skills for work and I am not afraid of challenges.
-        I currently live in <strong>Oulu</strong>, but I am willing to relocate elsewhere in <strong>Finland</strong> or <strong>abroad</strong>.<br><br>
-
-        I am also open to working on <strong>projects</strong> for companies and private clients. To make collaboration smooth and flexible,
-        I have a <strong>business ID (Y-tunnus)</strong>. As project work, I can design and/or develop, for example,
-        <strong>web applications</strong> and <strong>mobile applications</strong>. Feel free to get in touch so we can discuss further!<br><br>
-
-        In this portfolio, I present the skills and projects I have worked on during my studies as well as in my free time.
-        Take a look around and don't hesitate to contact me if something catches your interest!`,
+      welcomeText: `Hi! I’m Janne, a fifth-year computer science and engineering student at the University of Oulu. I develop Android apps in Kotlin at Nordea,
+        and <strong>Android development</strong> is my strongest area. I’m also interested in full-stack development, other mobile platforms, and game development.<br><br>
+        My thesis is the final part of my degree. I’m looking for a <strong>master’s thesis position</strong> where I can use software to solve a concrete problem.
+        That could mean building a new feature or improving an existing application. I’d like to design and implement the solution, then evaluate how well it works in practice.
+        If AI fits the project, I’d be interested in exploring whether it helps with tasks like comparing implementation options or writing tests.<br><br>
+        In <strong>software consulting</strong>, I’m drawn to projects where I can join a client’s team for a defined period and contribute directly to the code.
+        I’d be happy to join a team that needs an extra developer to build a feature or improve an application.
+        I also take on freelance web and mobile app projects through my own business.<br><br>
+        I’m based in Oulu and open to relocating elsewhere in Finland or abroad. You’ll find examples of my university and personal projects here.
+        If you have a thesis topic in mind or need a developer for a project, I’d be happy to talk.`,
       degree: 'Bachelor of Computer Science and Engineering',
       phone: 'Phone',
       email: 'Email',
@@ -346,15 +360,25 @@ export const translations = {
       linkedin: 'LinkedIn',
       phoneNumber: '+358 44 317 6026',
       emailAddress: 'janne.e.tuikka@gmail.com',
+      workExperienceTitle: 'Work Experience',
+      workExperienceLink: 'View my LinkedIn profile',
+      workExperience: [
+        {
+          company: 'Nordea',
+          role: 'Associate IT Developer (Android)',
+          details: 'Internship · April 2026 – Present · Oulu',
+          description: 'Android app development with Kotlin and Android Studio.'
+        }
+      ],
       programmingLanguagesTitle: 'Programming Languages',
+      featuredProjectsTitle: 'Featured Projects',
+      allProjects: 'View all projects',
       toolsTitle: 'Tools',
+      aiToolsTitle: 'AI Tools',
       educationTitle: 'Education',
       extraBoxText: `<strong>University of Oulu, Computer Science - Master's Studies 2025 -</strong><br><br>
-        57/120 ECTS completed (85-90 ECTS by spring)<br>
-        I specialize in applied computer science.
-        The studies have been interesting, and I have performed well in my courses.
-        My goal is to graduate as a Master of Science in Technology next autumn.
-        For this reason, I am looking for a suitable Master's thesis position during the summer.<br><br>
+        I have completed 90 of 120 ECTS credits with a GPA of 3.6. I specialize in applied computer science.<br>
+        I only have my master’s thesis left to complete and am currently looking for a thesis position.<br><br>
 
         <strong>University of Oulu, Computer Science - Bachelor's Degree 2022 - 2025</strong><br><br>
         180 ECTS with a GPA of 4.2.<br>
@@ -364,13 +388,18 @@ export const translations = {
       languagesTitle: 'Languages',
       extraBox2: ['Finnish (native)', 'English (excellent)', 'Swedish (basics)'],
       toolDescriptions: {
+        chatgpt: 'I use ChatGPT to help plan and code my personal software projects.',
+        gemini: 'I use Gemini to help me write code for Android apps.',
+        antigravity: 'I use Antigravity at work to develop Android, iOS, and web apps.',
+        jira: 'I use Jira to track tasks and bug reports in software development.',
+        jenkins: 'Jenkins automates software builds and tests in CI/CD pipelines.',
         git: 'I use Git for version control together with GitHub. I am proficient in using Git\'s basic commands efficiently.',
         github: 'GitHub is a platform I use for sharing and managing projects. I am very familiar with GitHub\'s features.',
         figma: 'I design user interfaces and prototypes using Figma. I can create interactive designs and prototypes.',
         vscode: 'A code editor I use daily for programming and debugging. I utilize various extensions to improve productivity.',
         androidstudio: 'I use Android Studio for mobile application development. With Android Studio, I test applications on different devices.',
         unity: 'I use Unity for game development. I am familiar with Unity\'s core features and tools for implementing game mechanics.',
-        arduino: 'I have used the Arduino platform to build microcontroller-based projects. I am familiar with the basics of Arduino programming.',
+        arduino: 'I have used the Arduino IDE to program microcontrollers in projects.',
         expo: 'I have used Expo in React Native application development. Expo simplifies building and testing applications.',
         raspberrypi: 'I have used Raspberry Pi devices in projects such as building an IoT weather station. I am familiar with basic usage and programming of the device.'
       }

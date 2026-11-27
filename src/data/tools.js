@@ -2,6 +2,18 @@
 
 export const getTools = (t) => [
   {
+    id: "jira",
+    name: "Jira",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg",
+    description: t.home.toolDescriptions.jira,
+  },
+  {
+    id: "jenkins",
+    name: "Jenkins",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jenkins/jenkins-original.svg",
+    description: t.home.toolDescriptions.jenkins,
+  },
+  {
     id:"git",
     name: "Git",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
@@ -39,7 +51,7 @@ export const getTools = (t) => [
   },
   {
     id:"arduino",
-    name: "Arduino",
+    name: "Arduino IDE",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg",
     description: t.home.toolDescriptions.arduino,
   },
@@ -54,5 +66,26 @@ export const getTools = (t) => [
     name: "Raspberry Pi",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg",
     description: t.home.toolDescriptions.raspberrypi,
+  },
+];
+
+export const getAiTools = (t) => [
+  {
+    id: "chatgpt",
+    name: "ChatGPT",
+    icon: "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg",
+    description: t.home.toolDescriptions.chatgpt,
+  },
+  {
+    id: "gemini",
+    name: "Gemini",
+    icon: "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg",
+    description: t.home.toolDescriptions.gemini,
+  },
+  {
+    id: "antigravity",
+    name: "Antigravity",
+    icon: "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/antigravity-color.svg",
+    description: t.home.toolDescriptions.antigravity,
   },
 ];

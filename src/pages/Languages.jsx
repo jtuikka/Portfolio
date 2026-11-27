@@ -1,4 +1,6 @@
-import { Link } from "react-router-dom";
+import { useLayoutEffect, useRef } from "react";
+import { Link, useLocation } from "react-router-dom";
+import ProjectsGrid from "../components/ProjectsGrid";
 import { useLanguage } from "../context/LanguageContext";
 import { translations } from "../translations/translations";
 import { getLanguages } from "../data/languages";
@@ -10,16 +12,19 @@ export default function Languages() {
 
   const languages = getLanguages(t);
   const projects = getProjects(t);
+  const { hash, key } = useLocation();
+  const projectsHeadingRef = useRef(null);
+
+  useLayoutEffect(() => {
+    if (hash === "#projects") {
+      projectsHeadingRef.current.scrollIntoView();
+      projectsHeadingRef.current.focus({ preventScroll: true });
+    }
+  }, [hash, key]);
 
   function slugify(id) {
     return id.toLowerCase().replace(/\s+/g, "-");
   }
-
-  const techIconBySlug = languages.reduce((acc, lang) => {
-    acc[slugify(lang.id)] = lang.icon;
-    return acc;
-  }, {});
-
 
   return (
     <main className="pageContent">
@@ -44,53 +49,10 @@ export default function Languages() {
         ))}
       </div>
 
-      <h1 className="projectsTitle">{t.languages.title2}</h1>
-
-      <div className="projectsGrid">
-        {projects.map((project) => {
-          const isSchool = project.type === t.projects.school;
-
-
-          return (
-            <Link
-              key={project.id} 
-              to={`/projects/${project.id}`}
-              className="projectCard"
-              aria-label={`${t.common.open} ${project.name}`}
-            >
-              <div className="projectHeader">
-                <div className="projectName">{project.name}</div>
-
-                <div className="projectDescription">{project.description}</div>
-              </div>
-
-              <div className="projectFooter">
-                <div className="projectTechRow" aria-label={`${project.name} ${t.common.technologies}`}>
-                  {project.technologies.map((tech) => {
-                    const icon = techIconBySlug[slugify(tech)];
-                    if (!icon) return null;
-                    return (
-                      <img
-                        key={tech}
-                        src={icon}
-                        alt={`${tech} ${t.common.icon}`}
-                        className="projectTechIcon"
-                        loading="lazy"
-                        title={tech}
-                      />
-                    );
-                  })}
-                </div>
-                {project.type && (
-                  <div className={`projectTag ${isSchool ? "tagSchool" : "tagPersonal"}`}>
-                    {project.type}
-                  </div>
-                )}
-              </div>
-            </Link>
-          );
-        })}
-      </div>
+      <h2 className="projectsTitle" id="projects" ref={projectsHeadingRef} tabIndex={-1}>
+        {t.languages.title2}
+      </h2>
+      <ProjectsGrid projects={projects} languages={languages} t={t} />
     </main>
   );
 }

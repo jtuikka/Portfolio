@@ -1,9 +1,6 @@
 /* Full-bleed */
 .langCarousel{
   position: relative;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
   background: #0b0b0b;

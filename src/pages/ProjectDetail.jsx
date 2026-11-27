@@ -1,4 +1,4 @@
-import { useMemo, useRef} from "react";
+import { useLayoutEffect, useMemo, useRef } from "react";
 import { useParams, useNavigate, useLocation } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
 import { translations } from "../translations/translations";
@@ -72,6 +72,10 @@ export default function ProjectDetail() {
   const t = translations[language];
   const navigate = useNavigate();
   const location = useLocation();
+
+  useLayoutEffect(() => {
+    if (location.state?.from === "/") window.scrollTo(0, 0);
+  }, [location]);
 
   const projects = useMemo(() => getProjects(t), [t]);
   const project = projects.find((p) => p.id === slug);
